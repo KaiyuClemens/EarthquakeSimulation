@@ -9,12 +9,12 @@ To do that, I studied how a spring oscillates. This can be considered a 0-dimens
 For the 1-dimensional model, I had to consider how neighboring nodes affect each other. Once the 1-dimensional model was working as intended, I expanded the model again to two dimensions.
 The resulting product is shown below:
 
-![EarthquakePropogation.png]
+![Earthquake Propagation Graph](EarthquakePropagation.png)
 
 A paramount part of the study of earthquakes is data analysis using seismometers. To simulate this, I took the data over time at a certain point to see the traces an earthquake leaves behind on a seismograph.
 One such simulation is shown below:
 
-![Seismometers.png]
+![Seismometer Trace Graph](Seismometers.png)
 
 ### Next Steps
 
